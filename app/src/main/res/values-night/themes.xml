@@ -1,0 +1,7 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Teste" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="buttonStyle">@style/Widget.Teste.GrayButton</item>
+        <item name="materialButtonStyle">@style/Widget.Teste.GrayMaterialButton</item>
+    </style>
+</resources>
